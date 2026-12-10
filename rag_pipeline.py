@@ -1,10 +1,11 @@
 
-from vector_store import create_vector_store, search_similar_records
+from vector_store import load_vector_store, search_similar_records
 from llm import generate_answer
 
-def ask_question(question):
-    index, df, model = create_vector_store()
+index, df, model = load_vector_store()
 
+
+def ask_question(question):
     results = search_similar_records(
         question, index, df, model, top_k=3
     )
@@ -34,3 +35,15 @@ def ask_question(question):
         "answer": answer,
         "sources": sources
     }
+
+
+if __name__ == "__main__":
+    question = "What facilities are available in the hostel?"
+
+    result = ask_question(question)
+
+    print("\nAnswer:", result["answer"])
+    print("\nSource Records:")
+
+    for source in result["sources"]:
+        print(source)

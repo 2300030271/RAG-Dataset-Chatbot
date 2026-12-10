@@ -9,6 +9,7 @@ from data_loader import load_dataset
 
 MODEL_NAME = "all-MiniLM-L6-v2"
 
+
 def create_vector_store():
     print("Loading dataset...")
 
@@ -28,25 +29,45 @@ def create_vector_store():
     )
 
     embeddings = np.asarray(embeddings, dtype="float32")
-
     faiss.normalize_L2(embeddings)
 
     print("Creating FAISS index...")
 
     dimension = embeddings.shape[1]
-
     index = faiss.IndexFlatIP(dimension)
     index.add(embeddings)
 
     os.makedirs("vector_store", exist_ok=True)
 
     faiss.write_index(index, "vector_store/college_faq.index")
-
     df.to_csv("vector_store/metadata.csv", index=False)
 
     print("\nFAISS index created successfully!")
     print("Total vectors:", index.ntotal)
     print("Vector dimension:", dimension)
+
+    return index, df, model
+
+
+def load_vector_store():
+    index_path = "vector_store/college_faq.index"
+    metadata_path = "vector_store/metadata.csv"
+
+    if not os.path.exists(index_path) or not os.path.exists(metadata_path):
+        print("Existing vector store not found.")
+        print("Creating a new vector store...")
+        return create_vector_store()
+
+    print("Loading existing FAISS index...")
+
+    index = faiss.read_index(index_path)
+    df = pd.read_csv(metadata_path)
+
+    print("Loading embedding model...")
+
+    model = SentenceTransformer(MODEL_NAME)
+
+    print("Vector store loaded successfully!")
 
     return index, df, model
 
@@ -74,7 +95,7 @@ def search_similar_records(question, index, df, model, top_k=3):
 
 
 if __name__ == "__main__":
-    index, df, model = create_vector_store()
+    index, df, model = load_vector_store()
 
     question = "Which courses are offered by the college?"
 
