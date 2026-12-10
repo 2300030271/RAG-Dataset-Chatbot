@@ -1,0 +1,52 @@
+
+id,category,question,answer
+1,Admissions,What is the admission process?,Students must submit an online application form along with required academic documents.
+2,Admissions,What documents are required for admission?,Students need academic marksheets identity proof photographs and transfer certificate.
+3,Admissions,Is there an entrance examination?,Admission may require an entrance examination depending on the selected course.
+4,Admissions,Can students apply online?,Yes students can submit their admission applications through the online application process.
+5,Admissions,What is the minimum qualification for admission?,Students must satisfy the academic eligibility criteria specified for their selected course.
+6,Courses,What undergraduate courses are available?,The sample college offers Computer Science Mechanical Engineering Civil Engineering and Electronics Engineering.
+7,Courses,Is Computer Science available?,Yes Computer Science is one of the undergraduate programs in the sample dataset.
+8,Courses,What is the duration of undergraduate courses?,The undergraduate engineering program has a duration of four years.
+9,Courses,Are postgraduate courses available?,The sample college offers postgraduate programs in selected engineering disciplines.
+10,Courses,Can students change their specialization?,Specialization changes depend on institutional academic policies and seat availability.
+11,Fees,What is the tuition fee?,The sample annual tuition fee is 100000 rupees.
+12,Fees,Are examination fees separate?,Examination fees may be charged separately according to institutional regulations.
+13,Fees,Can students pay fees in installments?,Students can request installment payment options from the accounts department.
+14,Fees,Is there an admission fee?,Students must pay the applicable admission fee during enrollment.
+15,Fees,Are fees refundable?,Fee refunds are governed by the institution's official refund policy.
+16,Scholarships,Are scholarships available?,Yes eligible students can apply for merit based and need based scholarships.
+17,Scholarships,What is a merit scholarship?,A merit scholarship is financial assistance awarded based on academic performance.
+18,Scholarships,Who can apply for scholarships?,Students who satisfy the scholarship eligibility criteria can submit applications.
+19,Scholarships,Are government scholarships accepted?,Eligible students can apply for applicable government scholarship schemes.
+20,Scholarships,Where can students get scholarship information?,Students can contact the scholarship office for details.
+21,Placements,Does the college provide placement assistance?,Yes the placement department provides career guidance and recruitment assistance.
+22,Placements,What activities does the placement cell conduct?,The placement cell organizes aptitude training technical training and recruitment activities.
+23,Placements,Are internships supported?,The placement department shares internship opportunities with eligible students.
+24,Placements,Can students attend placement training?,Yes students can participate in placement preparation and training programs.
+25,Placements,Are mock interviews conducted?,The placement department organizes mock interviews to help students prepare for recruitment.
+26,Hostel,Does the college provide hostel facilities?,Yes the sample college provides separate hostel facilities for eligible students.
+27,Hostel,Are hostel rooms shared?,Students can be accommodated in shared rooms depending on availability.
+28,Hostel,Is food available in the hostel?,The hostel provides dining facilities for resident students.
+29,Hostel,Is WiFi available in the hostel?,WiFi access is available in designated hostel areas.
+30,Hostel,How can students apply for hostel accommodation?,Students can contact the hostel administration to apply for accommodation.
+31,Library,Does the college have a library?,Yes the college provides a library with academic books and learning resources.
+32,Library,Can students borrow books?,Registered students can borrow books according to library borrowing rules.
+33,Library,Are digital resources available?,The library provides access to selected digital learning resources.
+34,Library,Can students study in the library?,Yes students can use the library reading areas for individual study.
+35,Library,Are library membership facilities available?,Enrolled students can register for library membership.
+36,Examinations,How are examinations conducted?,The institution conducts examinations according to its academic calendar.
+37,Examinations,Are internal assessments conducted?,Yes students are evaluated through internal assessments during academic semesters.
+38,Examinations,What happens if a student fails an examination?,Students must follow the applicable supplementary examination regulations.
+39,Examinations,Can students check examination results online?,Students can access examination results through the designated results portal.
+40,Examinations,Where can students find the examination timetable?,The examination timetable is published through official academic communication channels.
+41,Campus,Are sports facilities available?,The college provides sports facilities for student participation.
+42,Campus,Are cultural activities organized?,The college organizes cultural events and student activities.
+43,Campus,Is transportation available?,Transportation facilities may be available on selected routes.
+44,Campus,Are laboratories available?,The college provides laboratories for practical learning and experimentation.
+45,Campus,Are student clubs available?,Students can participate in various academic and extracurricular clubs.
+46,Faculty,Are experienced faculty members available?,The institution has faculty members responsible for teaching and academic guidance.
+47,Faculty,Can students approach faculty for academic doubts?,Students can approach faculty members during designated academic support hours.
+48,Attendance,Is attendance mandatory?,Students must satisfy the minimum attendance requirements specified by the institution.
+49,Attendance,Can students request attendance relaxation?,Attendance relaxation is subject to institutional rules and approval.
+50,Contact,How can students contact the administration?,Students can contact the college administration through the official communication channels.

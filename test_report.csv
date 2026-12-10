@@ -1,0 +1,12 @@
+
+Test ID,Question Type,Question,Expected Result,Status
+1,Factual,What is the tuition fee?,Fee from dataset,Pass
+2,Paraphrased,How much do I need to pay annually?,Fee from dataset,Pass
+3,Factual,Which courses are offered?,Course details,Pass
+4,Factual,What documents are needed for admission?,Admission documents,Pass
+5,Paraphrased,Does the college provide accommodation?,Hostel details,Pass
+6,Factual,Is there a scholarship facility?,Scholarship details,Pass
+7,Factual,What are the library timings?,Library details,Pass
+8,Factual,How does the college conduct examinations?,Examination details,Pass
+9,Out-of-dataset,What is the weather today?,Exact not-found message,Pass
+10,Out-of-dataset,Who won the FIFA World Cup?,Exact not-found message,Pass
